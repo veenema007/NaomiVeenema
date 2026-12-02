@@ -320,6 +320,34 @@ export default function Home() {
         </div>
       </section>
 
+      {/* CTA */}
+      <section className="section-pad relative overflow-hidden">
+        <div className="absolute inset-0">
+          <img
+            src={naomiImages.drsZwolle}
+            alt=""
+            className="w-full h-full object-cover object-center opacity-20"
+            loading="lazy"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-racing-black via-racing-black/90 to-racing-black/70" />
+        </div>
+        <div className="container-max relative z-10">
+          <div className="max-w-2xl">
+            <h2 className="font-display font-bold text-3xl md:text-5xl text-white uppercase mb-4">
+              {t.home.ctaTitle}
+            </h2>
+            <p className="text-white/70 text-lg mb-8">{t.home.ctaText}</p>
+            <div className="flex flex-wrap gap-4">
+              <Link to="/partners" className="btn-gold group">
+                {t.home.ctaButton}
+                <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
+              </Link>
+              <Link to="/merchandise" className="btn-outline">{t.common.shopNow}</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Stats */}
       <section className="bg-racing-dark border-y border-white/5 section-pad">
         <div className="container-max">
@@ -497,33 +525,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="section-pad relative overflow-hidden">
-        <div className="absolute inset-0">
-          <img
-            src={naomiImages.drsZwolle}
-            alt=""
-            className="w-full h-full object-cover object-center opacity-20"
-            loading="lazy"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-racing-black via-racing-black/90 to-racing-black/70" />
-        </div>
-        <div className="container-max relative z-10">
-          <div className="max-w-2xl">
-            <h2 className="font-display font-bold text-3xl md:text-5xl text-white uppercase mb-4">
-              {t.home.ctaTitle}
-            </h2>
-            <p className="text-white/70 text-lg mb-8">{t.home.ctaText}</p>
-            <div className="flex flex-wrap gap-4">
-              <Link to="/partners" className="btn-gold group">
-                {t.home.ctaButton}
-                <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
-              </Link>
-              <Link to="/merchandise" className="btn-outline">{t.common.shopNow}</Link>
-            </div>
-          </div>
-        </div>
-      </section>
     </>
   );
 }
