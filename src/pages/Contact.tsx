@@ -37,9 +37,9 @@ export default function Contact() {
   };
 
   const socials = [
-    { Icon: Instagram, label: 'Instagram', href: 'https://instagram.com' },
-    { Icon: Youtube, label: 'YouTube', href: 'https://youtube.com' },
-    { Icon: Facebook, label: 'Facebook', href: 'https://facebook.com' },
+    { Icon: Instagram, label: 'Instagram', href: 'https://instagram.com', hoverClass: 'hover:bg-gradient-to-tr hover:from-purple-600 hover:via-pink-500 hover:to-orange-400 hover:border-transparent hover:text-white' },
+    { Icon: Youtube, label: 'YouTube', href: 'https://youtube.com', hoverClass: 'hover:bg-red-600 hover:border-transparent hover:text-white' },
+    { Icon: Facebook, label: 'Facebook', href: 'https://facebook.com', hoverClass: 'hover:bg-blue-600 hover:border-transparent hover:text-white' },
   ];
 
   return (
@@ -100,7 +100,7 @@ export default function Contact() {
                       href={social.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-12 h-12 flex items-center justify-center border border-white/10 rounded-lg text-white/60 hover:text-gold-500 hover:border-gold-500/50 transition-all duration-300"
+                      className={`w-12 h-12 flex items-center justify-center border border-white/10 rounded-lg text-white/60 transition-all duration-300 ${social.hoverClass}`}
                       aria-label={social.label}
                     >
                       <social.Icon size={20} />
