@@ -128,7 +128,8 @@ export const translations = {
     partners: {
       title: 'Partners',
       subtitle: 'Samen naar de finish!',
-      intro: 'Om mijn doel te bereiken, werk ik samen met een groeiende groep enthousiaste partners. Dankzij hen sta ik op de startgrid. Zij zorgen ervoor dat ik me kan focussen op mijn ontwikkeling op en naast de baan. Jaarlijks haal ik alle partners uit hun dagelijkse wereld en nodig ik ze uit om een dag te beleven in mijn wereld. Succes gegarandeerd!',
+      intro: 'Racen doe je op de baan alleen, maar je wint nooit zonder een sterk team om je heen. Om mijn doel te bereiken, werk ik samen met een groeiende groep enthousiaste partners. Dankzij hun steun sta ik op de startgrid en kan ik mij volledig focussen op mijn ontwikkeling, zowel op als naast de baan.\nAls partner ben je een onderdeel van onze reis. Ik neem je mee achter de schermen in de pitbox, deel mijn ervaringen na elke race en zet mijn zichtbaarheid op het circuit actief in voor jouw bedrijf. Bovendien haal ik al mijn partners jaarlijks uit hun dagelijkse wereld om een onvergetelijke dag te beleven in mijn wereld. Succes gegarandeerd!\nSamen zorgen we voor snelheid, beleving en resultaat — op én naast het asfalt.',
+      introTitle: 'Bouw mee aan mijn race-avontuur',
       ctaText: 'Lijkt het jou ook leuk om samen nieuwe wegen in te slaan? Neem dan contact met mij op via info@naomiveenema.nl.',
       becomePartner: 'Word partner',
       becomePartnerText: 'Wil je onderdeel worden van mijn reis? Neem contact op om de mogelijkheden te bespreken.',
@@ -347,7 +348,8 @@ export const translations = {
     partners: {
       title: 'Partners',
       subtitle: 'Together to the finish!',
-      intro: 'To achieve my goal, I work together with a growing group of enthusiastic partners. Thanks to them, I am on the start grid. They ensure I can focus on my development on and off the track. Every year I take all partners out of their daily world and invite them to experience a day in my world. Success guaranteed!',
+      intro: 'Racing is done alone on the track, but you never win without a strong team around you. To achieve my goal, I work together with a growing group of enthusiastic partners. Thanks to their support, I am on the starting grid and can fully focus on my development, both on and off the track.\nAs a partner, you are part of our journey. I will take you behind the scenes in the pit box, share my experiences after every race and actively use my visibility at the circuit for your business. Moreover, I take all my partners out of their daily world every year to experience an unforgettable day in my world. Success guaranteed!\nTogether we create speed, experience and results — on and off the tarmac.',
+      introTitle: 'Help build my racing adventure',
       ctaText: 'Would you also like to explore new paths together? Then contact me via info@naomiveenema.nl.',
       becomePartner: 'Become a partner',
       becomePartnerText: 'Want to become part of my journey? Get in touch to discuss the possibilities.',

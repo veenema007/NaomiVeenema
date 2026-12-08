@@ -79,7 +79,10 @@ export default function Partners() {
               <span className="font-display text-gold-500 text-sm uppercase tracking-[0.3em]">Partnerships</span>
               <div className="h-px w-12 bg-gold-500" />
             </div>
-            <p className="text-white/70 text-lg leading-relaxed">{t.partners.intro}</p>
+            <h2 className="font-display font-bold text-2xl md:text-3xl text-white uppercase mb-6">{t.partners.introTitle}</h2>
+            {t.partners.intro.split('\n').map((para, i) => (
+              <p key={i} className="text-white/70 text-lg leading-relaxed mb-4 last:mb-0">{para}</p>
+            ))}
           </div>
         </div>
       </section>
