@@ -170,7 +170,7 @@ export default function About() {
               {t.home.ctaTitle}
             </h2>
             <p className="text-white/60 mb-6 max-w-xl mx-auto">{t.partners.becomePartnerText}</p>
-            <Link to="/contact" className="btn-gold inline-flex group">
+            <Link to="/partners" className="btn-gold inline-flex group">
               {t.partners.becomePartner}
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </Link>
