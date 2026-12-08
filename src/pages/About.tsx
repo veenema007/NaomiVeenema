@@ -91,6 +91,10 @@ export default function About() {
               </div>
             ))}
           </div>
+          <div className="mt-12 max-w-3xl mx-auto text-center">
+            <h3 className="font-display font-bold text-xl md:text-2xl text-white uppercase mb-4">{t.home.statsMoreTitle}</h3>
+            <p className="text-white/60 leading-relaxed">{t.home.statsMoreText}</p>
+          </div>
         </div>
       </section>
 
