@@ -33,16 +33,16 @@ export default function Footer() {
             <p className="text-white/60 text-sm leading-relaxed mb-6">{t.footer.tagline}</p>
             <div className="flex gap-3">
               {[
-                { Icon: Instagram, href: 'https://www.instagram.com/naomiveenema/' },
-                { Icon: Youtube, href: 'https://youtube.com/@naomiveenema' },
-                { Icon: Facebook, href: 'https://www.facebook.com/profile.php?id=100076864294541' }
-              ].map(({ Icon, href }, i) => (
+                { Icon: Instagram, href: 'https://www.instagram.com/naomiveenema/', hoverClass: 'hover:bg-gradient-to-tr hover:from-purple-600 hover:via-pink-500 hover:to-orange-400 hover:border-transparent hover:text-white' },
+                { Icon: Youtube, href: 'https://youtube.com/@naomiveenema', hoverClass: 'hover:bg-red-600 hover:border-transparent hover:text-white' },
+                { Icon: Facebook, href: 'https://www.facebook.com/profile.php?id=100076864294541', hoverClass: 'hover:bg-blue-600 hover:border-transparent hover:text-white' }
+              ].map(({ Icon, href, hoverClass }, i) => (
                 <a
                   key={i}
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-10 h-10 flex items-center justify-center border border-white/10 rounded text-white/60 hover:text-gold-500 hover:border-gold-500/50 transition-all duration-300"
+                  className={`w-10 h-10 flex items-center justify-center border border-white/10 rounded text-white/60 transition-all duration-300 ${hoverClass}`}
                 >
                   <Icon size={18} />
                 </a>
