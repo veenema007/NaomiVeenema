@@ -128,7 +128,7 @@ function playTick(audioContext: AudioContext): void {
 }
 
 function Countdown() {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const [countdown, setCountdown] = useState<CountdownValues>(getCountdownValues);
   const [soundOn, setSoundOn] = useState(false);
   const audioContextRef = useRef<AudioContext | null>(null);
@@ -179,26 +179,26 @@ function Countdown() {
           <div className="relative z-10">
             <div className="mb-4 flex items-center gap-2 text-gold-400">
               <Calendar size={18} />
-              <span className="font-display text-xs font-bold uppercase tracking-[0.24em]">Volgende race</span>
+              <span className="font-display text-xs font-bold uppercase tracking-[0.24em]">{t.home.countdownEyebrow}</span>
             </div>
-            <p className="font-display text-sm font-bold uppercase tracking-wider text-white/70">13 december 2026</p>
+            <p className="font-display text-sm font-bold uppercase tracking-wider text-white/70">{t.home.raceBannerDate}</p>
             <h2 className="mt-1 font-display text-2xl font-bold uppercase leading-tight text-white">Into the dark</h2>
-            <p className="mt-2 text-sm leading-relaxed text-white/70">6-uurs race op TT Circuit Assen</p>
+            <p className="mt-2 text-sm leading-relaxed text-white/70">{t.home.raceBannerSubtitle}</p>
             <div className="mt-5 grid grid-cols-2 gap-3 border-t border-white/10 pt-4">
               <div>
-                <span className="block text-[10px] font-bold uppercase tracking-wider text-gold-400">Kwalificatie</span>
-                <span className="mt-1 block font-display text-sm font-bold text-white">10.30–11.30 uur</span>
+                <span className="block text-[10px] font-bold uppercase tracking-wider text-gold-400">{t.home.raceBannerQual}</span>
+                <span className="mt-1 block font-display text-sm font-bold text-white">{lang === 'nl' ? '10.30–11.30 uur' : '10:30–11:30 AM'}</span>
               </div>
               <div>
-                <span className="block text-[10px] font-bold uppercase tracking-wider text-gold-400">Start race</span>
-                <span className="mt-1 block font-display text-sm font-bold text-white">12.45 uur</span>
+                <span className="block text-[10px] font-bold uppercase tracking-wider text-gold-400">{t.home.raceBannerStart}</span>
+                <span className="mt-1 block font-display text-sm font-bold text-white">{lang === 'nl' ? '12.45 uur' : '12:45 PM'}</span>
               </div>
             </div>
             <Link
               to="/programma"
               className="btn-gold group mt-5 inline-flex w-full items-center justify-center gap-2"
             >
-              Programma
+              {t.home.programButton}
               <ChevronRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
