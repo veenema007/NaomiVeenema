@@ -300,6 +300,20 @@ export const careerHistory = [
 
 export const newsArticles = [
   {
+    id: 16,
+    category: 'race',
+    date: '2026-12-08',
+    image: '/images/news/DSC_2239.jpg',
+    imagePosition: 'center 50%',
+    images: ['/images/news/DSC_2239.jpg'],
+    titleNl: 'Zondag 13 december: Into the dark, 6-uurs race op TT Circuit Assen!',
+    titleEn: 'Sunday 13 December: Into the dark, 6-hour race at TT Circuit Assen!',
+    excerptNl: 'Aankomende zondag staat ik aan de start van Into the dark, een 6-uurs race op het TT Circuit in Assen. Kwalificatie om 10.30 uur, de start volgt om 12.45 uur.',
+    excerptEn: 'This Sunday I will be on the grid for Into the dark, a 6-hour race at TT Circuit Assen. Qualifying at 10:30 AM, the race starts at 12:45 PM.',
+    bodyNl: 'Aankomende zondag 13 december rijd ik een heel speciaal evenement: Into the dark, een 6-uurs race op het TT Circuit in Assen! Zoals de naam al zegt rijden we door tot in de schemering, dus dat belooft een spectaculaardag te worden.\n\nDe dag begint met inschrijven en keuring vanaf 08.30 uur, gevolgd door de briefing voor alle deelnemers om 09.30 uur. Na de tijdtraining van 10.30 tot 11.30 uur en een pauze rijden we om 12.30 uur uit naar de startopstelling. Om 12.45 uur gaat de race van start en rijden we door tot 18.45 uur.\n\nIk kan niet wachten om van start te gaan. Kom gerust langs aan het circuit om aan te moedigen, dat betekent enorm veel!',
+    bodyEn: 'This Sunday 13 December I will race a very special event: Into the dark, a 6-hour race at TT Circuit Assen! As the name suggests, we race on into the dusk, so it promises to be a spectacular day.\n\nThe day starts with registration and scrutineering from 08:30 AM, followed by the drivers briefing at 09:30 AM. After the qualifying session from 10:30 to 11:30 AM and a break, we head out to the grid at 12:30 PM. The race goes green at 12:45 PM and runs until 6:45 PM.\n\nI cannot wait to get started. Come along to the circuit to cheer, it means a lot!'
+  },
+  {
     id: 15,
     category: 'race',
     date: '2026-11-22',
