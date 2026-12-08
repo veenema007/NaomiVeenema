@@ -8,6 +8,7 @@
 - NXTGP racing series context; TT Circuit Assen referenced.
 - Home page features a countdown clock; as of Dec 2025 it highlights: "Into the dark" 6-hour race, 13 December 2026, TT Circuit Assen (race 12.45–18.45).
 - Hidden standalone "Programma" page for Into the dark (not linked in nav): accessible only via "Programma" button in the race banner beside the home clock; contains full day schedule (08.30 inschrijven/keuring, 09.30 briefing, 10.30 tijdtraining, 11.30 pauze, 12.30 uitrijden startopstelling, 12.45–18.45 race) and a back-to-home button.
+- Site is deployed on Vercel.
 
 ## Brand personality & voice
 
@@ -33,6 +34,7 @@
 - Race banner (home) and program page are now fully bilingual (NL + EN), including times in English notation (10:30–11:30 AM, 12:45 PM) and "Program"/"Back to home" buttons. Dutch text unchanged.
 - News content is date-based with structured photo attachment; photos can serve as hero and first inline image; already bilingual.
 - Program page is intentionally unlisted (no menu entry) — reachable only via banner button; needs updating if race details change.
+- `vercel.json` added at project root with a catch-all rewrite (`/(.*)` → `/index.html`) so client-side routing works on Vercel for direct visits/refreshes of subpages; build verified afterward.
 - Build verification performed after content edits.
 
 ## Open questions & assumptions
