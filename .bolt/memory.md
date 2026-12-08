@@ -14,7 +14,8 @@
 
 - Modern, sporty racing identity.
 - User communicates in Dutch; assistant responses in Dutch unless context switches.
-- News and program content available in Dutch and English.
+- News, program, and partners-intro content available in Dutch and English.
+- Partner communication emphasizes partnership narrative: teamwork, behind-the-scenes involvement (pitbox, race debriefs), visibility on circuit, annual partner experience day, "snelheid, beleving en resultaat".
 
 ## Visual design & UX direction
 
@@ -22,6 +23,7 @@
 - Sporty, premium aesthetic — production-quality, not generic.
 - Responsive across all pages.
 - Race announcement banner next to countdown clock: banner above clock on mobile, beside it on desktop; banner is the primary announcement spot and holds a "Programma"/"Program" CTA button.
+- Partners page: intro section uses a separate heading plus multiple paragraphs, rendered stacked under "Partnerships".
 - News articles support a hero/featured image plus inline photos within article body.
 - Media files follow naming like `NXTGP_Assen-<number>.jpg`.
 
@@ -30,16 +32,17 @@
 - Framework: vite-react with Tailwind CSS, React hooks, Lucide React icons.
 - `@/` path alias maps to `src/`.
 - No extra UI/icon packages beyond defaults unless explicitly requested.
-- Language handled via a `useLang()` hook (language comes from `useLang()`, not a `t.lang` field) plus a central translation file; page strings reference translation keys.
-- Race banner (home) and program page are now fully bilingual (NL + EN), including times in English notation (10:30–11:30 AM, 12:45 PM) and "Program"/"Back to home" buttons. Dutch text unchanged.
-- News content is date-based with structured photo attachment; photos can serve as hero and first inline image; already bilingual.
+- Language handled via a `useLang()` hook plus a central translation file; page strings reference translation keys (e.g. partners intro via `t.partners.intro`).
+- Partners-page intro replaced (user-supplied Dutch copy) with heading "Bouw mee aan mijn race-avontuur" and three paragraphs ending in "Samen zorgen we voor snelheid, beleving en resultaat — op én naast het asfalt."; English version translated as "Help build my racing adventure". Structure converted from single paragraph to title + paragraphs.
+- Race banner (home) and program page are fully bilingual (NL + EN), including English time notation and "Program"/"Back to home" buttons.
+- News content is date-based with structured photo attachment; photos can serve as hero and first inline image; bilingual.
 - Program page is intentionally unlisted (no menu entry) — reachable only via banner button; needs updating if race details change.
-- `vercel.json` added at project root with a catch-all rewrite (`/(.*)` → `/index.html`) so client-side routing works on Vercel for direct visits/refreshes of subpages; build verified afterward.
+- `vercel.json` at project root with catch-all rewrite (`/(.*)` → `/index.html`) so client-side routing works on Vercel for direct visits/refreshes of subpages.
 - Build verification performed after content edits.
 
 ## Open questions & assumptions
 
-- Full EN/NL parity across the remaining pages is unconfirmed; banner, program page, and news are done, other pages may still be Dutch-only.
+- Full EN/NL parity across remaining pages unconfirmed; banner, program page, news, and partners intro are done, other pages may still be Dutch-only.
 - News articles likely sourced from a data/content structure — exact storage mechanism not yet visible.
 - Merchandise page scope (shop integration vs. display-only) unclear.
 - Photo gallery organization and asset directory conventions need confirmation.
