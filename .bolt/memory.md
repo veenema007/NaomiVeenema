@@ -14,8 +14,8 @@
 
 - Modern, sporty racing identity.
 - User communicates in Dutch; assistant responses in Dutch unless context switches.
-- News, program, and partners-intro content available in Dutch and English.
-- Partner communication emphasizes partnership narrative: teamwork, behind-the-scenes involvement (pitbox, race debriefs), visibility on circuit, annual partner experience day, "snelheid, beleving en resultaat".
+- News, program, home CTA, and partners-intro content available in Dutch and English.
+- Partner messaging leans into "join the team" narrative: not standing on the sideline, visibility on track, partner circuit day, business network — key phrases: "Je staat niet langs de zijlijn", "Stap jij in?", "snelheid, beleving en resultaat".
 
 ## Visual design & UX direction
 
@@ -23,6 +23,7 @@
 - Sporty, premium aesthetic — production-quality, not generic.
 - Responsive across all pages.
 - Race announcement banner next to countdown clock: banner above clock on mobile, beside it on desktop; banner is the primary announcement spot and holds a "Programma"/"Program" CTA button.
+- Home page CTA section "Klaar voor het avontuur?" carries a partner-oriented paragraph (replaced Dec 2025 with the join-the-team copy ending in "Stap jij in?").
 - Partners page: intro section uses a separate heading plus multiple paragraphs, rendered stacked under "Partnerships".
 - News articles support a hero/featured image plus inline photos within article body.
 - Media files follow naming like `NXTGP_Assen-<number>.jpg`.
@@ -33,7 +34,8 @@
 - `@/` path alias maps to `src/`.
 - No extra UI/icon packages beyond defaults unless explicitly requested.
 - Language handled via a `useLang()` hook plus a central translation file; page strings reference translation keys (e.g. partners intro via `t.partners.intro`).
-- Partners-page intro replaced (user-supplied Dutch copy) with heading "Bouw mee aan mijn race-avontuur" and three paragraphs ending in "Samen zorgen we voor snelheid, beleving en resultaat — op én naast het asfalt."; English version translated as "Help build my racing adventure". Structure converted from single paragraph to title + paragraphs.
+- Home CTA paragraph replaced with user-supplied partner copy ("Topresultaten op het circuit behaal je echter nooit alleen… Stap jij in?"), English version translated alongside; NL/EN kept in sync.
+- Partners-page intro replaced (user-supplied Dutch copy) with heading "Bouw mee aan mijn race-avontuur" and three paragraphs; English version "Help build my racing adventure". Structure: title + paragraphs.
 - Race banner (home) and program page are fully bilingual (NL + EN), including English time notation and "Program"/"Back to home" buttons.
 - News content is date-based with structured photo attachment; photos can serve as hero and first inline image; bilingual.
 - Program page is intentionally unlisted (no menu entry) — reachable only via banner button; needs updating if race details change.
@@ -42,7 +44,7 @@
 
 ## Open questions & assumptions
 
-- Full EN/NL parity across remaining pages unconfirmed; banner, program page, news, and partners intro are done, other pages may still be Dutch-only.
+- Full EN/NL parity across remaining pages unconfirmed; banner, program page, news, partners intro, and home CTA are done, other pages may still be Dutch-only.
 - News articles likely sourced from a data/content structure — exact storage mechanism not yet visible.
 - Merchandise page scope (shop integration vs. display-only) unclear.
 - Photo gallery organization and asset directory conventions need confirmation.
