@@ -172,7 +172,31 @@ function Countdown() {
   return (
     <section className="relative overflow-hidden bg-carbon border-y border-gold-500/20 section-pad">
       <div className="absolute inset-0 bg-gradient-to-r from-burgundy-900/40 via-transparent to-burgundy-900/40" />
-      <div className="container-max relative z-10">
+      <div className="container-max relative z-10 grid items-center gap-8 lg:grid-cols-[minmax(280px,0.85fr)_minmax(0,1.6fr)]">
+        <div className="relative overflow-hidden rounded-2xl border border-gold-500/40 bg-gradient-to-br from-burgundy-950 via-burgundy-900/80 to-racing-black p-5 shadow-xl shadow-black/30 sm:p-6">
+          <div className="absolute -right-10 -top-10 h-28 w-28 rounded-full border border-gold-500/20" />
+          <div className="absolute -right-4 -top-4 h-16 w-16 rounded-full border border-gold-500/20" />
+          <div className="relative z-10">
+            <div className="mb-4 flex items-center gap-2 text-gold-400">
+              <Calendar size={18} />
+              <span className="font-display text-xs font-bold uppercase tracking-[0.24em]">Volgende race</span>
+            </div>
+            <p className="font-display text-sm font-bold uppercase tracking-wider text-white/70">13 december 2026</p>
+            <h2 className="mt-1 font-display text-2xl font-bold uppercase leading-tight text-white">Into the dark</h2>
+            <p className="mt-2 text-sm leading-relaxed text-white/70">6-uurs race op TT Circuit Assen</p>
+            <div className="mt-5 grid grid-cols-2 gap-3 border-t border-white/10 pt-4">
+              <div>
+                <span className="block text-[10px] font-bold uppercase tracking-wider text-gold-400">Kwalificatie</span>
+                <span className="mt-1 block font-display text-sm font-bold text-white">10.30–11.30 uur</span>
+              </div>
+              <div>
+                <span className="block text-[10px] font-bold uppercase tracking-wider text-gold-400">Start race</span>
+                <span className="mt-1 block font-display text-sm font-bold text-white">12.45 uur</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div className="flex items-center justify-center">
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5">
             {units.map((unit) => (
