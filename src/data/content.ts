@@ -291,7 +291,7 @@ export const careerHistory = [
   { year: '2026', series: 'NXT GP Dutch Open 7', seriesEn: 'NXT GP Dutch Open 7', result: '2e plaats Semi-pro & 2e plaats Rookies', resultEn: '2nd place Semi-pro & 2nd place Rookies' },
   { year: '2026', series: 'NXT GP Dutch Open 6', seriesEn: 'NXT GP Dutch Open 6', result: '3e plaats', resultEn: '3rd place' },
   { year: '2026', series: "Kampioen Women's Only", seriesEn: "Women's Only Champion", result: 'Kampioen (24 races)', resultEn: 'Champion (24 races)' },
-  { year: '2026', series: 'Dutch Racing Series + NXT GP', seriesEn: 'Dutch Racing Series + NXT GP', result: 'Huidig seizoen', resultEn: 'Current season' },
+  { year: '2026', series: 'Dutch Racing Series + NXT GP', seriesEn: 'Dutch Racing Series + NXT GP', result: '13 weekenden, 49 races', resultEn: '13 weekends, 49 races' },
   { year: '2026', series: 'TT Circuit Assen (BMW)', seriesEn: 'TT Circuit Assen (BMW)', result: 'Eerste race-auto ervaring', resultEn: 'First race car experience' },
   { year: '2025', series: "Kampioen Women's Only", seriesEn: "Women's Only Champion", result: 'Kampioen (9 races)', resultEn: 'Champion (9 races)' },
   { year: '2025', series: 'Dutch Racing Series', seriesEn: 'Dutch Racing Series', result: '2 races', resultEn: '2 races' },
