@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, MapPin, Send, CheckCircle, AlertCircle, Instagram, Youtube, Facebook, Clock } from 'lucide-react';
+import { Mail, MapPin, Send, CheckCircle, AlertCircle, Instagram, Youtube, Facebook } from 'lucide-react';
 import PageHeader from '@/components/PageHeader';
 import { useLang } from '@/i18n/LanguageContext';
 import { supabase } from '@/lib/supabase';
@@ -46,7 +46,7 @@ export default function Contact() {
     <>
       <Seo
         title="Contact"
-        description="Neem contact op met Naomi Veenema voor samenwerkingen, sponsorship, media-aanvragen of algemene vragen. Reactie binnen 24-48 uur."
+        description="Neem contact op met Naomi Veenema voor samenwerkingen, sponsorship, media-aanvragen of algemene vragen."
         path="/contact"
       />
       <PageHeader
@@ -83,17 +83,6 @@ export default function Contact() {
                     <div>
                       <div className="text-white/40 text-xs font-display uppercase tracking-wider mb-1">{t.contact.location}</div>
                       <div className="text-white text-sm">{t.contact.locationValue}</div>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 bg-burgundy-800/30 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <Clock size={18} className="text-gold-500" />
-                    </div>
-                    <div>
-                      <div className="text-white/40 text-xs font-display uppercase tracking-wider mb-1">
-                        {lang === 'nl' ? 'Reactietijd' : 'Response time'}
-                      </div>
-                      <div className="text-white text-sm">24-48h</div>
                     </div>
                   </div>
                 </div>
