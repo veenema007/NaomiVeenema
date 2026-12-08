@@ -71,9 +71,19 @@ export default function Partners() {
       />
 
       {/* Intro */}
-      <section className="section-pad">
-        <div className="container-max">
-          <div className="max-w-3xl mx-auto text-center">
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-0">
+          <img
+            src="/images/news/Sponsorevent_Sponsoren_01.jpeg"
+            alt=""
+            className="w-full h-full object-cover object-center"
+            loading="lazy"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-racing-black/95 via-racing-black/80 to-racing-black/60" />
+          <div className="absolute inset-0 bg-gradient-to-t from-racing-black via-transparent to-racing-black/40" />
+        </div>
+        <div className="container-max relative z-10">
+          <div className="max-w-3xl mx-auto text-center py-20 md:py-28">
             <div className="flex items-center justify-center gap-3 mb-4">
               <div className="h-px w-12 bg-gold-500" />
               <span className="font-display text-gold-500 text-sm uppercase tracking-[0.3em]">Partnerships</span>
@@ -81,13 +91,8 @@ export default function Partners() {
             </div>
             <h2 className="font-display font-bold text-2xl md:text-3xl text-white uppercase mb-6">{t.partners.introTitle}</h2>
             {t.partners.intro.split('\n').map((para, i) => (
-              <p key={i} className="text-white/70 text-lg leading-relaxed mb-4 last:mb-0">{para}</p>
+              <p key={i} className="text-white/80 text-lg leading-relaxed mb-4 last:mb-0">{para}</p>
             ))}
-            <img
-              src="/images/news/Sponsorevent_Sponsoren_01.jpeg"
-              alt="Naomi Veenema met haar partners"
-              className="mt-10 mx-auto rounded-lg border border-gold-500/20 shadow-lg shadow-racing-black/50 max-w-2xl w-full object-cover"
-            />
           </div>
         </div>
       </section>
