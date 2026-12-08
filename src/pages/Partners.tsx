@@ -83,6 +83,11 @@ export default function Partners() {
             {t.partners.intro.split('\n').map((para, i) => (
               <p key={i} className="text-white/70 text-lg leading-relaxed mb-4 last:mb-0">{para}</p>
             ))}
+            <img
+              src="/images/news/Sponsorevent_Sponsoren_01.jpeg"
+              alt="Naomi Veenema met haar partners"
+              className="mt-10 mx-auto rounded-lg border border-gold-500/20 shadow-lg shadow-racing-black/50 max-w-2xl w-full object-cover"
+            />
           </div>
         </div>
       </section>
