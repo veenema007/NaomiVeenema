@@ -10,6 +10,7 @@ import NewsArticle from '@/pages/NewsArticle';
 import Gallery from '@/pages/Gallery';
 import Merchandise from '@/pages/Merchandise';
 import Contact from '@/pages/Contact';
+import RaceProgram from '@/pages/RaceProgram';
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
             <Route path="/fotogalerij" element={<Gallery />} />
             <Route path="/merchandise" element={<Merchandise />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/programma" element={<RaceProgram />} />
             <Route path="*" element={<Home />} />
           </Route>
         </Routes>

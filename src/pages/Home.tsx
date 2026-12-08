@@ -194,6 +194,13 @@ function Countdown() {
                 <span className="mt-1 block font-display text-sm font-bold text-white">12.45 uur</span>
               </div>
             </div>
+            <Link
+              to="/programma"
+              className="btn-gold group mt-5 inline-flex w-full items-center justify-center gap-2"
+            >
+              Programma
+              <ChevronRight size={18} className="group-hover:translate-x-1 transition-transform" />
+            </Link>
           </div>
         </div>
 
