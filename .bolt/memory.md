@@ -34,17 +34,17 @@
 - `@/` path alias maps to `src/`.
 - No extra UI/icon packages beyond defaults unless explicitly requested.
 - Language handled via a `useLang()` hook plus a central translation file; page strings reference translation keys (e.g. partners intro via `t.partners.intro`).
-- Home CTA paragraph replaced with user-supplied partner copy ("Topresultaten op het circuit behaal je echter nooit alleen… Stap jij in?"), English version translated alongside; NL/EN kept in sync.
 - Partners-page intro replaced (user-supplied Dutch copy) with heading "Bouw mee aan mijn race-avontuur" and three paragraphs; English version "Help build my racing adventure". Structure: title + paragraphs.
 - Race banner (home) and program page are fully bilingual (NL + EN), including English time notation and "Program"/"Back to home" buttons.
 - News content is date-based with structured photo attachment; photos can serve as hero and first inline image; bilingual.
 - Program page is intentionally unlisted (no menu entry) — reachable only via banner button; needs updating if race details change.
 - `vercel.json` at project root with catch-all rewrite (`/(.*)` → `/index.html`) so client-side routing works on Vercel for direct visits/refreshes of subpages.
+- Partner CTA buttons standardized to "Word nu partner" (EN: "Become a partner now"): the bottom button on the biography/Over mij page was renamed from "Word partner" and now links to the partners page (previously contact); the home page button "Word nu een partner" was renamed to "Word nu partner".
 - Build verification performed after content edits.
 
 ## Open questions & assumptions
 
-- Full EN/NL parity across remaining pages unconfirmed; banner, program page, news, partners intro, and home CTA are done, other pages may still be Dutch-only.
+- Full EN/NL parity across remaining pages unconfirmed; banner, program page, news, partners intro, home CTA, and partner CTA buttons are done, other pages may still be Dutch-only.
 - News articles likely sourced from a data/content structure — exact storage mechanism not yet visible.
 - Merchandise page scope (shop integration vs. display-only) unclear.
 - Photo gallery organization and asset directory conventions need confirmation.
