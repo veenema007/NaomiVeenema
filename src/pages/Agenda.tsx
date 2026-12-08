@@ -131,7 +131,7 @@ export default function Agenda() {
                             <span className="flex items-center gap-1.5">
                               <Calendar size={14} className="text-gold-500" />
                               {formatDate(race.date)}
-                              {race.endDate ? ` — ${formatEndDate(race.endDate)}` : ''}
+                              {race.endDate ? `, ${formatEndDate(race.endDate)}` : ''}
                             </span>
                           </div>
                         </div>

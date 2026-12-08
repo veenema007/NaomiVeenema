@@ -308,7 +308,7 @@ export const translations = {
       subtitle: 'Meet the driver behind the helmet',
       intro: 'I am Naomi Veenema and I am from Leeuwarden. My great passion is racing and everything that comes with it. I have a mind that never stands still, until I step into a kart or car. Then all thoughts stop. Not because I switch off, but because I am fully on: analyzing, feeling, steering.',
       bio1Title: 'The beginning',
-      bio1Text: 'It started as a hobby — a bit of karting here and there. But it kept growing. I entered my first race against experienced guys and girls who had been competitive karting for years. With half a year of hobby karting, I finished 6th! That was when it got interesting...',
+      bio1Text: 'It started as a hobby, a bit of karting here and there. But it kept growing. I entered my first race against experienced guys and girls who had been competitive karting for years. With half a year of hobby karting, I finished 6th! That was when it got interesting...',
       bio2Title: 'The breakthrough',
       bio2Text: 'Then followed the Women\'s Only Kart Championship. In a field full of competitive racers I won 6 of the 9 races, and with that the championship! That was the moment I knew: I want more of this! I got my own Tillotson T4 kart, drove a BMW at the TT circuit in Assen, and since then everything has been about one goal.',
       bio3Title: 'My place in motorsport',
@@ -348,7 +348,7 @@ export const translations = {
     partners: {
       title: 'Partners',
       subtitle: 'Together to the finish!',
-      intro: 'Racing is done alone on the track, but you never win without a strong team around you. To achieve my goal, I work together with a growing group of enthusiastic partners. Thanks to their support, I am on the starting grid and can fully focus on my development, both on and off the track.\nAs a partner, you are part of our journey. I will take you behind the scenes in the pit box, share my experiences after every race and actively use my visibility at the circuit for your business. Moreover, I take all my partners out of their daily world every year to experience an unforgettable day in my world. Success guaranteed!\nTogether we create speed, experience and results — on and off the tarmac.',
+      intro: 'Racing is done alone on the track, but you never win without a strong team around you. To achieve my goal, I work together with a growing group of enthusiastic partners. Thanks to their support, I am on the starting grid and can fully focus on my development, both on and off the track.\nAs a partner, you are part of our journey. I will take you behind the scenes in the pit box, share my experiences after every race and actively use my visibility at the circuit for your business. Moreover, I take all my partners out of their daily world every year to experience an unforgettable day in my world. Success guaranteed!\nTogether we create speed, experience and results, on and off the tarmac.',
       introTitle: 'Help build my racing adventure',
       ctaText: 'Would you also like to explore new paths together? Then contact me via info@naomiveenema.nl.',
       becomePartner: 'Become a partner now',

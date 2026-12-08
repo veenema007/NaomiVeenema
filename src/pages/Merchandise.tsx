@@ -10,7 +10,7 @@ export default function Merchandise() {
     <>
       <Seo
         title="Merchandise"
-        description="Officiële merchandise van Naomi Veenema. Binnenkort beschikbaar — houd de website in de gaten voor de lancering."
+        description="Officiële merchandise van Naomi Veenema. Binnenkort beschikbaar, houd de website in de gaten voor de lancering."
         path="/merchandise"
       />
       <PageHeader
