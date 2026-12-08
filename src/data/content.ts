@@ -305,7 +305,7 @@ export const newsArticles = [
     date: '2026-12-08',
     image: '/images/news/DSC_2239.jpg',
     imagePosition: 'center 50%',
-    images: ['/images/news/DSC_2239.jpg'],
+    images: ['/images/news/DSC_2239.jpg', '/images/news/aankondigingFinaLeaseCup.jpeg'],
     titleNl: 'Zondag 13 december: Into the dark, 6-uurs race op TT Circuit Assen!',
     titleEn: 'Sunday 13 December: Into the dark, 6-hour race at TT Circuit Assen!',
     excerptNl: 'Aankomende zondag staat ik aan de start van Into the dark, een 6-uurs race op het TT Circuit in Assen. Kwalificatie om 10.30 uur, de start volgt om 12.45 uur.',
