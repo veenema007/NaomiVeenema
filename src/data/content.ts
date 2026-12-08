@@ -255,7 +255,7 @@ export const raceCalendar = [
     date: '2026-11-20',
     endDate: '2026-11-22',
     flag: '🇳🇱',
-    status: 'scheduled',
+    status: 'finished',
     time: '09:00 - 17:00',
   },
   {
@@ -268,8 +268,21 @@ export const raceCalendar = [
     date: '2026-11-27',
     endDate: '2026-11-29',
     flag: '🇳🇱',
-    status: 'scheduled',
+    status: 'finished',
     time: '10:00 - 17:00',
+  },
+  {
+    id: 6,
+    round: null,
+    name: 'Into the dark, 6-uurs race',
+    circuit: 'TT Circuit Assen',
+    country: 'Nederland',
+    countryEn: 'Netherlands',
+    date: '2026-12-13',
+    endDate: null,
+    flag: '🇳🇱',
+    status: 'scheduled',
+    time: '10:30 - 18:45',
   },
 ];
 
