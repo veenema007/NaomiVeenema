@@ -328,8 +328,8 @@ export const newsArticles = [
     ],
     titleNl: 'Racelicentie is binnen!',
     titleEn: 'Racing licence secured!',
-    excerptNl: 'De nationale racelicentie is binnen na een intensieve driedaagse racecursus bij PureDriving.',
-    excerptEn: 'The national racing licence is secured after an intensive three-day racing course at PureDriving.',
+    excerptNl: 'Ik heb de nationale racelicentie behaald na een intensieve driedaagse racecursus bij PureDriving.',
+    excerptEn: 'I secured my national racing licence after an intensive three-day racing course at PureDriving.',
     bodyNl: 'Yesss! De nationale racelicentie is binnen! Nu kan het racen gaan beginnen! Afgelopen weekend heb ik een 3 dagen lange racecursus gevolgd bij PureDriving. Elke dag bezig met oefeningen, zelfstandig rijden, tips krijgen van de instructeurs en theorie leren.\n\nNa een minder fijne eerste dag, waarbij de auto stuk ging, was de rest van het weekend top! Ik heb enorm veel geleerd, erg veel plezier gehad, en nog meer zin in volgend jaar gekregen!',
     bodyEn: 'Yes! The national racing licence is secured! Now the racing can begin! Last weekend I completed a three-day racing course at PureDriving. Every day was filled with exercises, independent driving, tips from the instructors and theory lessons.\n\nAfter a less enjoyable first day, when the car broke down, the rest of the weekend was fantastic! I learned an incredible amount, had a lot of fun and became even more excited for next year.'
   },
@@ -430,8 +430,8 @@ export const newsArticles = [
     ],
     titleNl: 'DRS GP.7 - Lelystad',
     titleEn: 'DRS GP.7 - Lelystad',
-    excerptNl: 'Op 13 september was de 7de race van het DRS kampioenschap in Lelystad. Een dag met wisselende weersomstandigheden en een les in doorzetten.',
-    excerptEn: 'On 13 September was the 7th race of the DRS championship in Lelystad. A day with constantly changing weather conditions and a lesson in perseverance.',
+    excerptNl: 'Op 13 september reed ik de 7de race van het DRS kampioenschap in Lelystad. Een dag met wisselende weersomstandigheden en een les in doorzetten.',
+    excerptEn: 'On 13 September, I raced the 7th round of the DRS championship in Lelystad. A day with constantly changing weather conditions and a lesson in perseverance.',
     bodyNl: 'Op 13 september was de 7de race van het DRS kampioenschap in Lelystad. Een dag met constant wisselende weersomstandigheden. Normaal ben ik in alle omstandigheden erg snel op de baan in Lelystad, maar dit was niet mijn dag. Wel heb ik er veel van geleerd als het gaat om teleurstelling en doorzetten.',
     bodyEn: 'On 13 September was the 7th race of the DRS championship in Lelystad. A day with constantly changing weather conditions. Normally I am very fast on the track in Lelystad in all conditions, but this was not my day. However, I learned a lot from it when it comes to disappointment and perseverance.'
   },
