@@ -209,7 +209,7 @@ export const translations = {
       pressText: 'Voor persvragen, interviews en media-aanvragen kun je een e-mail sturen.',
     },
     footer: {
-      tagline: 'Coureur op weg naar de top',
+      tagline: 'Trots racetalent uit Friesland, Noord-Nederland',
       quickLinks: 'Snelle links',
       connect: 'Volg me',
       newsletter: 'Nieuwsbrief',
@@ -429,7 +429,7 @@ export const translations = {
       pressText: 'For press inquiries, interviews and media requests, you can send an email.',
     },
     footer: {
-      tagline: 'Racing driver on the way to the top',
+      tagline: 'Proud racing talent from Friesland, Northern Netherlands',
       quickLinks: 'Quick links',
       connect: 'Follow me',
       newsletter: 'Newsletter',
