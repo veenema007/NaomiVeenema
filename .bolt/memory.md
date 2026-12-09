@@ -8,14 +8,14 @@
 - NXTGP racing series context; TT Circuit Assen referenced.
 - Home page features a countdown clock; as of Dec 2025 it highlights: "Into the dark" 6-hour race, 13 December 2026, TT Circuit Assen (race 12.45–18.45).
 - Hidden standalone "Programma" page for Into the dark (not linked in nav): accessible only via "Programma" button in the race banner beside the home clock; contains full day schedule (08.30 inschrijven/keuring, 09.30 briefing, 10.30 tijdtraining, 11.30 pauze, 12.30 uitrijden startopstelling, 12.45–18.45 race) and a back-to-home button.
-- News includes a 13 November announcement about the FinaLeaseCup: Naomi makes the step from karting to autosport in 2027.
+- News items include FinaLeaseCup announcement (Nov 13: karting → autosport in 2027), dubbel podium Assen, Women's Only-finale, GT World Challenge bezoek, racedag 7 met Esmee Kosterman, sponsorevent, Women's Only Shootout, podium Emmen, racedag 6 met Laura van den Hengel, racelicentie behaald, DRS GP 7 in Lelystad (13 september).
 - Site is deployed on Vercel.
 
 ## Brand personality & voice
 
 - Modern, sporty racing identity.
 - User communicates in Dutch; assistant responses in Dutch unless context switches.
-- All news items now consistently use first person (ik-persoon) in title, summary, and body — in both NL ("ik") and EN ("I"). A Dec 2025 pass rewrote eight items that still used "Naomi/ze" in summaries (two also in body text): dubbel podium Assen, Women's Only-finale, GT World Challenge bezoek, racedag 7 met Esmee Kosterman, sponsorevent, Women's Only Shootout, podium Emmen, racedag 6 met Laura van den Hengel.
+- All news items consistently use first person (ik-vorm) in title, summary, and body — in both NL ("ik") and EN ("I"). Two passes (Dec 2025) rewrote items still using "Naomi/ze": first pass covered eight items' summaries (two also body text); second pass fixed the last two summaries (racelicentie, DRS GP 7 Lelystad) in NL and EN. News ik-vorm is now complete.
 - Partner messaging leans into "join the team" narrative: "Je staat niet langs de zijlijn", "Stap jij in?", "snelheid, beleving en resultaat".
 - No emdashes (—) in any site copy; en dashes in time ranges (e.g. "12.45 – 18.45") are acceptable.
 
@@ -41,7 +41,7 @@
 - `vercel.json` with catch-all rewrite (`/(.*)` → `/index.html`) for client-side routing on Vercel.
 - Partner CTA buttons standardized to "Word nu partner" (EN: "Become a partner now"); biography and home buttons link to partners page.
 - Emdash cleanup (Dec 2025) applied in EN biography, EN partner intro, agenda date separator, hidden merchandise SEO description.
-- Build verification performed after content edits (also after the ik-vorm news pass).
+- Build verification performed after content edits (also after both ik-vorm news passes).
 
 ## Open questions & assumptions
 
