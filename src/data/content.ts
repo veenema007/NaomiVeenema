@@ -361,8 +361,8 @@ export const newsArticles = [
     ],
     titleNl: 'Dubbel podium bij NXT GP Dutch Open 7 in Assen!',
     titleEn: 'Double podium at NXT GP Dutch Open 7 in Assen!',
-    excerptNl: 'Op 30 oktober tot 1 november reed Naomi de NXT GP Dutch Open 7 op de TT Junior Track in Assen. Ze eindigde op de 2de plaats bij de Semi-Pro en ook 2de bij de Rookies.',
-    excerptEn: 'From 30 October to 1 November, Naomi raced the NXT GP Dutch Open 7 at the TT Junior Track in Assen. She finished 2nd in the Semi-Pro class and also 2nd in the Rookies class.',
+    excerptNl: 'Van 30 oktober tot 1 november reed ik de NXT GP Dutch Open 7 op de TT Junior Track in Assen. Ik eindigde op de 2de plaats bij de Semi-Pro en ook 2de bij de Rookies.',
+    excerptEn: 'From 30 October to 1 November, I raced the NXT GP Dutch Open 7 at the TT Junior Track in Assen. I finished 2nd in the Semi-Pro class and also 2nd in the Rookies class.',
     bodyNl: 'Op 30 oktober tot en met 1 november reed ik de NXT GP Dutch Open 7 op de TT Junior Track in Assen. Een fantastisch weekend met mooie races en veel strijd op de baan. Ik eindigde op de 2de plaats bij de Semi-Pro en ook op de 2de plaats bij de Rookies. Twee keer op het podium in n weekend, daar ben ik super trots op! Foto\'s van dit weekend volgen later.',
     bodyEn: 'From 30 October to 1 November, I raced the NXT GP Dutch Open 7 at the TT Junior Track in Assen. A fantastic weekend with great races and plenty of battles on track. I finished 2nd in the Semi-Pro class and also 2nd in the Rookies class. Two podiums in one weekend, I am super proud of that! Photos from this weekend will follow later.'
   },
@@ -389,8 +389,8 @@ export const newsArticles = [
     images: ['/images/news/Champion.jpeg', '/images/news/Juichen.jpeg', '/images/news/Podium_WOKC_finals.jpeg', '/images/news/Startopstelling.jpeg'],
     titleNl: 'Voor de 2de keer Women\'s Only kampioen!',
     titleEn: 'Women\'s Only champion for the 2nd time!',
-    excerptNl: 'Op 23 september 2026 reed Naomi de finale van het Women\'s Only Kart Kampioenschap met gastcoach Emely de Heus. Net zoals in 2025 werd ze kampioen!',
-    excerptEn: 'On 23 September 2026, Naomi raced the finale of the Women\'s Only Kart Championship with guest coach Emely de Heus. Just like in 2025, she became champion!',
+    excerptNl: 'Op 23 september 2026 reed ik de finale van het Women\'s Only Kart Kampioenschap met gastcoach Emely de Heus. Net zoals in 2025 werd ik kampioen!',
+    excerptEn: 'On 23 September 2026, I raced the finale of the Women\'s Only Kart Championship with guest coach Emely de Heus. Just like in 2025, I became champion!',
     bodyNl: 'Op 23 september 2026, reed ik de finale van het Women\'s Only Kart Kampioenschap van 2026, met als gastcoach Emely de Heus. Net zoals in 2025, werd ik kampioen!',
     bodyEn: 'On 23 September 2026, I raced the finale of the 2026 Women\'s Only Kart Championship, with Emely de Heus as guest coach. Just like in 2025, I became champion!'
   },
@@ -414,8 +414,8 @@ export const newsArticles = [
     ],
     titleNl: 'Kijkje bij de GT World Challenge op Zandvoort',
     titleEn: 'A look at the GT World Challenge at Zandvoort',
-    excerptNl: 'Op 20 september bezocht Naomi de GT World Challenge op circuit Zandvoort. Prachtige races en auto\'s, en een rondleiding door de garage van Iron Dames door Laura van den Hengel.',
-    excerptEn: 'On 20 September, Naomi visited the GT World Challenge at Circuit Zandvoort. Beautiful races and cars, and a tour of the Iron Dames garage by Laura van den Hengel.',
+    excerptNl: 'Op 20 september bezocht ik de GT World Challenge op circuit Zandvoort. Prachtige races en auto\'s, en een rondleiding door de garage van Iron Dames door Laura van den Hengel.',
+    excerptEn: 'On 20 September, I visited the GT World Challenge at Circuit Zandvoort. Beautiful races and cars, and a tour of the Iron Dames garage by Laura van den Hengel.',
     bodyNl: 'Op 20 september bezocht ik de GT World Challenge op circuit Zandvoort. Wat een prachtige races en auto\'s! Dit is toch wel de droom! Ook nog een rondleiding door de garage gekregen van Laura van den Hengel bij Iron Dames. Heel vet!',
     bodyEn: 'On 20 September, I visited the GT World Challenge at Circuit Zandvoort. What beautiful races and cars! This is the dream! I also got a tour of the Iron Dames garage from Laura van den Hengel. Very cool!'
   },
@@ -448,10 +448,10 @@ export const newsArticles = [
     ],
     titleNl: 'Women\'s Only Kartcompetitie racedag 7: overall dagwinnaar!',
     titleEn: "Women\'s Only Kartcompetitie race day 7: overall winner of the day!",
-    excerptNl: 'Op 2 september werd Naomi tweede in race 1 en eerste in race 2 en 3. Daarmee werd ze overall dagwinnaar. De gastcoach was Esmee Kosterman.',
-    excerptEn: 'On 2 September, Naomi finished second in race 1 and first in races 2 and 3, making her the overall winner of the day. Her guest coach was Esmee Kosterman.',
-    bodyNl: 'Op 2 september reed Naomi de zevende racedag van de Women\'s Only Kartcompetitie met gastcoach Esmee Kosterman. Ze werd tweede in race 1 en eerste in race 2 en 3, waarmee ze overall dagwinnaar werd.',
-    bodyEn: 'On 2 September, Naomi raced the seventh round of the Women\'s Only Kartcompetitie with guest coach Esmee Kosterman. She finished second in race 1 and won race 2 and 3, making her overall winner of the day.'
+    excerptNl: 'Op 2 september werd ik tweede in race 1 en eerste in race 2 en 3. Daarmee werd ik overall dagwinnaar. De gastcoach was Esmee Kosterman.',
+    excerptEn: 'On 2 September, I finished second in race 1 and won races 2 and 3, making me the overall winner of the day. My guest coach was Esmee Kosterman.',
+    bodyNl: 'Op 2 september reed ik de zevende racedag van de Women\'s Only Kartcompetitie met gastcoach Esmee Kosterman. Ik werd tweede in race 1 en eerste in race 2 en 3, waarmee ik overall dagwinnaar werd.',
+    bodyEn: 'On 2 September, I raced the seventh round of the Women\'s Only Kartcompetitie with guest coach Esmee Kosterman. I finished second in race 1 and won race 2 and 3, making me overall winner of the day.'
   },
   {
     id: 9,
@@ -469,8 +469,8 @@ export const newsArticles = [
     ],
     titleNl: 'Naomi Veenema sponsorevent 2026',
     titleEn: 'Naomi Veenema sponsor event 2026',
-    excerptNl: 'Op 20 juni organiseerde Naomi een sponsorevent bij de kartbaan in Lelystad voor haar Mogelijkmakers. Een prachtige dag met verhalen en gezellig racen!',
-    excerptEn: 'On 20 June, Naomi organized a sponsor event at the kart track in Lelystad for her Enablers. A beautiful day with stories and fun racing!',
+    excerptNl: 'Op 20 juni organiseerde ik een sponsorevent bij de kartbaan in Lelystad voor mijn Mogelijkmakers. Een prachtige dag met verhalen en gezellig racen!',
+    excerptEn: 'On 20 June, I organized a sponsor event at the kart track in Lelystad for my Enablers. A beautiful day with stories and fun racing!',
     bodyNl: 'Op 20 juni heb ik een sponsorevent georganiseerd bij de kartbaan in Lelystad voor de mensen waar ik niet zonder kan in deze sport; mijn Mogelijkmakers! Het was een prachtige dag waar ik over mezelf en mijn plannen heb verteld en waar we gezellig met z\'n allen konden racen!',
     bodyEn: 'On 20 June, I organized a sponsor event at the kart track in Lelystad for the people I cannot do without in this sport: my Enablers! It was a beautiful day where I told about myself and my plans, and where we all had fun racing together!'
   },
@@ -492,8 +492,8 @@ export const newsArticles = [
     ],
     titleNl: 'Women\'s Only Shootout',
     titleEn: 'Women\'s Only Shootout',
-    excerptNl: 'Op 3 juni deed Naomi mee aan de Women\'s Only Shootout voor een plek in het Women\'s Only Racing Team. Na 3 spannende races in de regen was ze de overall winnaar!',
-    excerptEn: 'On 3 June, Naomi participated in the Women\'s Only Shootout for a spot in the Women\'s Only Racing Team. After 3 exciting races in the rain, she was the overall winner!',
+    excerptNl: 'Op 3 juni deed ik mee aan de Women\'s Only Shootout voor een plek in het Women\'s Only Racing Team. Na 3 spannende races in de regen was ik de overall winnaar!',
+    excerptEn: 'On 3 June, I participated in the Women\'s Only Shootout for a spot in the Women\'s Only Racing Team. After 3 exciting races in the rain, I was the overall winner!',
     bodyNl: 'Op 3 juni heb ik meegedaan aan de Women\'s Only shootout! Waarvoor? Om een plekje te winnen in het Women\'s Only Racing Team! Na 3 spannende races in de regen, was ik de overall winnaar! Dus met trots mag ik zeggen dat ik in het team zit.',
     bodyEn: 'On 3 June, I participated in the Women\'s Only shootout! What for? To win a spot in the Women\'s Only Racing Team! After 3 exciting races in the rain, I was the overall winner! So I am proud to say that I am on the team.'
   },
@@ -513,8 +513,8 @@ export const newsArticles = [
     ],
     titleNl: 'Podium (3de plaats) bij NXT GP Dutch Open 6 op Karting Emmen',
     titleEn: 'Podium (3rd place) at NXT GP Dutch Open 6 at Karting Emmen',
-    excerptNl: 'Op 16-18 oktober reed Naomi de NXT GP Dutch Open 6 op Karting Emmen en eindigde op de 3de plaats op het podium.',
-    excerptEn: 'On 16-18 October, Naomi raced the NXT GP Dutch Open 6 at Karting Emmen and finished 3rd on the podium.',
+    excerptNl: 'Van 16 tot en met 18 oktober reed ik de NXT GP Dutch Open 6 op Karting Emmen en ik eindigde op de 3de plaats op het podium.',
+    excerptEn: 'From 16 to 18 October, I raced the NXT GP Dutch Open 6 at Karting Emmen and finished 3rd on the podium.',
     bodyNl: 'Op 16 tot en met 18 oktober reed ik de NXT GP Dutch Open 6 op Karting Emmen. Een mooi weekend met spannende races en ik eindigde op de 3de plaats op het podium!',
     bodyEn: 'From 16 to 18 October, I raced the NXT GP Dutch Open 6 at Karting Emmen. A great weekend with exciting races and I finished 3rd on the podium!'
   },
@@ -532,10 +532,10 @@ export const newsArticles = [
     ],
     titleNl: 'Women\'s Only Kartcompetitie racedag 6: derde van de dag!',
     titleEn: 'Women\'s Only Kartcompetitie race day 6: third overall!',
-    excerptNl: 'Op 5 augustus werd Naomi derde van de dag tijdens racedag 6 van de Women\'s Only Kartcompetitie. De gastcoach was Laura van den Hengel.',
-    excerptEn: 'On 5 August, Naomi finished third overall during race day 6 of the Women\'s Only Kartcompetitie. Her guest coach was Laura van den Hengel.',
-    bodyNl: 'Op 5 augustus reed Naomi racedag 6 van de Women\'s Only Kartcompetitie. Met Laura van den Hengel als gastcoach werd ze derde van de dag.',
-    bodyEn: 'On 5 August, Naomi raced round 6 of the Women\'s Only Kartcompetitie. With Laura van den Hengel as her guest coach, she finished third overall.'
+    excerptNl: 'Op 5 augustus werd ik derde van de dag tijdens racedag 6 van de Women\'s Only Kartcompetitie. De gastcoach was Laura van den Hengel.',
+    excerptEn: 'On 5 August, I finished third overall during race day 6 of the Women\'s Only Kartcompetitie. My guest coach was Laura van den Hengel.',
+    bodyNl: 'Op 5 augustus reed ik racedag 6 van de Women\'s Only Kartcompetitie. Met Laura van den Hengel als gastcoach werd ik derde van de dag.',
+    bodyEn: 'On 5 August, I raced round 6 of the Women\'s Only Kartcompetitie. With Laura van den Hengel as my guest coach, I finished third overall.'
   },
 ];
 
