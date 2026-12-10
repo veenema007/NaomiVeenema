@@ -315,7 +315,6 @@ export default function Home() {
 
         {/* Scroll indicator */}
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden md:flex flex-col items-center gap-2 animate-pulse">
-          <span className="text-white/40 text-xs font-display uppercase tracking-widest">{t.home.scrollDown}</span>
           <div className="w-px h-12 bg-gradient-to-b from-gold-500 to-transparent" />
         </div>
       </section>
