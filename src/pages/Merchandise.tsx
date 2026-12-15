@@ -9,12 +9,13 @@ export default function Merchandise() {
   return (
     <>
       <Seo
-        title="Merchandise"
-        description="Officiële merchandise van Naomi Veenema. Binnenkort beschikbaar, houd de website in de gaten voor de lancering."
+        title={t.seo.merchTitle}
+        full
+        description="Officiële merchandise en teamwear van Naomi Veenema. Binnenkort beschikbaar, houd de website in de gaten voor de lancering."
         path="/merchandise"
       />
       <PageHeader
-        title={t.merch.title}
+        title={t.seo.merchH1}
         subtitle={t.merch.subtitle}
         bgImage={naomiImages.portraitRace}
       />

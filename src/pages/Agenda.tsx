@@ -57,12 +57,13 @@ export default function Agenda() {
   return (
     <>
       <Seo
-        title="Agenda"
-        description="Bekijk de race-agenda van Naomi Veenema. Alle aankomende en afgelopen races, data, circuits en resultaten op één plek."
+        title={t.seo.agendaTitle}
+        full
+        description="Bekijk de race-agenda en kalender van Naomi Veenema. Alle races en evenementen, data, circuits en resultaten op één plek."
         path="/agenda"
       />
       <PageHeader
-        title={t.agenda.title}
+        title={t.seo.agendaH1}
         subtitle={t.agenda.subtitle}
         bgImage={naomiImages.action1}
       />

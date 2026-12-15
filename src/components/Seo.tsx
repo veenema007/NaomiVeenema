@@ -5,17 +5,20 @@ type SeoProps = {
   description: string;
   path?: string;
   image?: string;
+  full?: boolean;
 };
 
 const BASE_URL = 'https://naomiveenema.nl';
 const DEFAULT_IMAGE = '/images/logo/ndv-logo-header.png';
 
-export default function Seo({ title, description, path = '', image }: SeoProps) {
+export default function Seo({ title, description, path = '', image, full }: SeoProps) {
   const url = `${BASE_URL}${path}`;
   const ogImage = image ?? `${BASE_URL}${DEFAULT_IMAGE}`;
-  const fullTitle = title === 'Naomi Veenema'
+  const fullTitle = full
     ? title
-    : `${title} | Naomi Veenema`;
+    : title === 'Naomi Veenema'
+      ? title
+      : `${title} | Naomi Veenema`;
 
   return (
     <Helmet>

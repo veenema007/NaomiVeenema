@@ -269,8 +269,9 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Naomi Veenema"
-        description="Ontdek de officiële website van Naomi Veenema, talentvolle Nederlandse autocoureur. Volg haar racereis, agenda, laatste nieuws en partners op het circuit."
+        title={t.seo.homeTitle}
+        full
+        description="Ontdek de officiële website van Naomi Veenema, racetalent uit Friesland op weg naar de FinaLeaseCup 2027. Volg haar racereis, agenda, laatste nieuws en partners."
         path="/"
       />
       {/* Hero */}
@@ -298,9 +299,13 @@ export default function Home() {
               </span>
             </div>
 
-            <h1 className="animate-fade-in-up text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-display font-bold text-white uppercase tracking-tight text-shadow-lg" style={{ animationDelay: '100ms' }}>
-              {t.home.heroTitle}
+            <h1 className="animate-fade-in-up text-3xl sm:text-4xl md:text-5xl font-display font-bold text-gold-400 uppercase tracking-tight text-shadow-lg mb-3" style={{ animationDelay: '50ms' }}>
+              {t.seo.homeH1}
             </h1>
+
+            <h2 className="animate-fade-in-up text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-display font-bold text-white uppercase tracking-tight text-shadow-lg" style={{ animationDelay: '100ms' }}>
+              {t.home.heroTitle}
+            </h2>
 
             <p className="animate-fade-in-up mt-6 text-lg md:text-xl text-white/80 leading-relaxed max-w-xl" style={{ animationDelay: '200ms' }}>
               {t.home.heroSubtitle}

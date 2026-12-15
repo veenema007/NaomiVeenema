@@ -60,12 +60,13 @@ export default function Partners() {
   return (
     <>
       <Seo
-        title="Partners"
-        description="Ontdek de partners en sponsoren die Naomi Veenema steunen op haar racereis. Word ook partner en maak deel uit van dit raceteam."
+        title={t.seo.partnersTitle}
+        full
+        description="Word zakelijk partner van Naomi Veenema. Autosport-sponsoring voor bedrijven in Friesland en Noord-Nederland: zichtbaarheid, hospitality en bereik."
         path="/partners"
       />
       <PageHeader
-        title={t.partners.title}
+        title={t.seo.partnersH1}
         subtitle={t.partners.subtitle}
         bgImage={naomiImages.drsZwolle}
       />

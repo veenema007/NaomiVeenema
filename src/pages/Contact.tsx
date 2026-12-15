@@ -45,12 +45,13 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contact"
-        description="Neem contact op met Naomi Veenema voor samenwerkingen, sponsorship, media-aanvragen of algemene vragen."
+        title={t.seo.contactTitle}
+        full
+        description="Neem contact op met Naomi Veenema voor sponsoraanvragen, persaanvragen of algemene vragen."
         path="/contact"
       />
       <PageHeader
-        title={t.contact.title}
+        title={t.seo.contactH1}
         subtitle={t.contact.subtitle}
         bgImage={naomiImages.action1}
       />

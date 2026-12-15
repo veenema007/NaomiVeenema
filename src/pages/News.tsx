@@ -43,12 +43,13 @@ export default function News() {
   return (
     <>
       <Seo
-        title="Nieuws"
-        description="Het laatste nieuws over Naomi Veenema. Race-verslagen, teamupdates en achter de schermen bij deze jonge Nederlandse autocoureur."
+        title={t.seo.newsTitle}
+        full
+        description="Het laatste nieuws en raceverslagen van Naomi Veenema. Updates vanaf het circuit, teamnieuws en verhalen achter de schermen."
         path="/nieuws"
       />
       <PageHeader
-        title={t.news.title}
+        title={t.seo.newsH1}
         subtitle={t.news.subtitle}
         bgImage={naomiImages.action2}
       />

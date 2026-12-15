@@ -24,12 +24,13 @@ export default function About() {
   return (
     <>
       <Seo
-        title="Over mij"
-        description="Maak kennis met Naomi Veenema, Nederlandse autocoureur met passie voor racerij. Lees haar verhaal, carrière en ambitie om de top te bereiken."
+        title={t.seo.aboutTitle}
+        full
+        description="Maak kennis met Naomi Veenema uit Leeuwarden: van kartkampioen naar de autosport. Lees haar verhaal, carrière en ambitie om de top te bereiken."
         path="/over-mij"
       />
       <PageHeader
-        title={t.about.title}
+        title={t.seo.aboutH1}
         subtitle={t.about.subtitle}
         bgImage={naomiImages.action2}
       />
