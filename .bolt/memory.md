@@ -26,7 +26,7 @@
 - Color palette: black, burgundy, white, gold.
 - Sporty, premium aesthetic; responsive across all pages.
 - Hero pattern (full-bleed photo background with dark overlay, text on top) established on home page; also applied to partners intro.
-- Home hero: buttons "Ontdek mijn verhaal" + "Bekijk schema"; beneath them a gold, semibold, uppercase highlight line about FinaLeaseCup 2027 partner debuutseizoen; page H1 now stands prominently in gold above the name in the hero.
+- Home hero: buttons "Ontdek mijn verhaal" + "Bekijk schema"; beneath them a gold, semibold, uppercase highlight line about FinaLeaseCup 2027 partner debuutseizoen. The gold H1 line above the name in the hero was removed on request — the name "Naomi Veenema" now stands alone in the hero (SEO title/meta unchanged).
 - Footer layout: logo with tagline text directly beneath it.
 - Race announcement banner next to countdown clock: above clock on mobile, beside it on desktop; "Afgelopen"/"Finished" badge and label "Laatste race"/"Last race".
 - Under the home clock: placeholder banner for a future race-impression media item of the 6 uur van Assen ("Into the Dark").
@@ -38,10 +38,10 @@
 
 ## Decisions, constraints & rationale
 
-- Framework: vite-react with Tailwind CSS, React hooks, Lucide React icons; `@/` alias maps to `src/`; no extra UI/icon packages unless requested.
+- Framework: vite-react with Tailwind CSS, React hooks, Lucide React icons; `@/` alias maps to `src/`; no extra UI/icon packages unless requested. Global `.bolt/prompt` instructions apply (not restated here).
 - Language via `useLang()` hook plus central translation file; page strings use translation keys (e.g. `t.partners.intro`).
 - Per-page SEO implemented: dynamic unique `<title>` and `<meta description>` plus visible H1 per page, updating on navigation via a Seo component; URL structure unchanged. H1s and titles live in the translation file (EN variants provided).
-- Established page H1s: Home "Op weg naar de FinaLeaseCup 2027"; Over mij "Naomi Veenema: Racetalent uit Leeuwarden"; Partners "Word zakelijk partner van Naomi Veenema"; Agenda "Racekalender & Evenementen"; Nieuws "Laatste nieuws & verslagen vanaf het rapport vanaf het circuit"→ "Laatste nieuws & verslagen vanaf het circuit"; Merchandise "Officiële Naomi Veenema Shop"; Contact "Neem contact op".
+- Established page H1s: Home "Op weg naar de FinaLeaseCup 2027" (kept as SEO title; removed from visible hero); Over mij "Naomi Veenema: Racetalent uit Leeuwarden"; Partners "Word zakelijk partner van Naomi Veenema"; Agenda "Racekalender & Evenementen"; Nieuws "Laatste nieuws & verslagen vanaf het circuit"; Merchandise "Officiële Naomi Veenema Shop"; Contact "Neem contact op".
 - Contact form option labels live in the translation file — fully bilingual.
 - News content is date-based with structured photo attachment (hero + first inline); bilingual.
 - Program page intentionally unlisted — reachable only via banner button; needs updating if race details change.
