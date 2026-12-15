@@ -320,6 +320,13 @@ export default function Home() {
                 <ChevronRight size={18} />
               </Link>
             </div>
+
+            <p
+              className="animate-fade-in-up mt-6 font-display text-base md:text-lg font-bold uppercase tracking-wide text-gold-400"
+              style={{ animationDelay: '350ms' }}
+            >
+              {t.home.heroFinaLease}
+            </p>
           </div>
         </div>
 
