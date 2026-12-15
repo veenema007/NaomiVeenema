@@ -322,7 +322,7 @@ export default function Home() {
             </div>
 
             <p
-              className="animate-fade-in-up mt-6 font-display text-base md:text-lg font-bold uppercase tracking-wide text-gold-400"
+              className="animate-fade-in-up mt-8 inline-block rounded-lg border-2 border-gold-500/60 bg-white/5 px-5 py-3 backdrop-blur-sm font-display text-xl md:text-2xl font-bold uppercase tracking-wide text-gradient-gold"
               style={{ animationDelay: '350ms' }}
             >
               {t.home.heroFinaLease}
