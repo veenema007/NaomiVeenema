@@ -26,32 +26,34 @@
 - Color palette: black, burgundy, white, gold.
 - Sporty, premium aesthetic; responsive across all pages.
 - Hero pattern (full-bleed photo background with dark overlay, text on top) established on home page; also applied to partners intro.
-- Home hero: buttons "Ontdek mijn verhaal" + "Bekijk schema"; beneath them an eye-catching highlight line in gold, semibold, uppercase: "Op weg naar de FinaLeaseCup 2027: word partner van mijn debuutseizoen in de autosport" (EN: "On the road to the FinaLeaseCup 2027: become a partner of my debut season in car racing").
+- Home hero: buttons "Ontdek mijn verhaal" + "Bekijk schema"; beneath them a gold, semibold, uppercase highlight line: "Op weg naar de FinaLeaseCup 2027: word partner van mijn debuutseizoen in de autosport" (EN equivalent present).
 - Footer layout: logo with tagline text directly beneath it.
-- Race announcement banner next to countdown clock: banner above clock on mobile, beside it on desktop; carries "Afgelopen" badge (EN "Finished") and label "Laatste race" (EN "Last race").
+- Race announcement banner next to countdown clock: above clock on mobile, beside it on desktop; carries "Afgelopen" badge (EN "Finished") and label "Laatste race" (EN "Last race").
 - Under the home clock: banner with placeholder text "Binnenkort hier een impressie van mijn eerste race in de autosport tijdens de 6 uur van Assen; Into the Dark!" — spot for a future race-impression media item.
 - Agenda page: races can be marked finished; 2027 notice banner at top.
 - Home CTA section "Klaar voor het avontuur?" carries join-the-team partner copy ending in "Stap jij in?".
 - News articles support a hero/featured image plus inline photos in the body.
 - Media files follow naming like `NXTGP_Assen-<number>.jpg`.
+- Contact form "Onderwerp" is now a required dropdown (select) with three bilingual options: "Ik heb interesse in sponsoring" / "Persaanvraag" / "Algemene vraag" (EN: sponsorship interest, press inquiry, general question) — replaces the free-text subject field.
 
 ## Decisions, constraints & rationale
 
 - Framework: vite-react with Tailwind CSS, React hooks, Lucide React icons; `@/` alias maps to `src/`; no extra UI/icon packages unless requested.
 - Language via `useLang()` hook plus central translation file; page strings use translation keys (e.g. `t.partners.intro`).
+- Contact form option labels live in the translation file — fully bilingual.
 - News content is date-based with structured photo attachment (hero + first inline); bilingual.
 - Program page intentionally unlisted — reachable only via banner button; needs updating if race details change.
 - `vercel.json` catch-all rewrite (`/(.*)` → `/index.html`) for client-side routing on Vercel.
 - Partner CTA buttons standardized to "Word nu partner" (EN: "Become a partner now"); biography and home buttons link to partners page.
-- FinaLeaseCup 2027 highlight added under home hero buttons as a standout element (gold, bold, uppercase) — part of the 2027 debut-season partner push.
 - Build verification is standard practice after content edits.
 
 ## Open questions & assumptions
 
-- Full EN/NL parity across remaining pages unconfirmed; banner, program page, news, partners intro, home CTA, home hero highlight, partner CTA buttons, agenda notices, and footer are done.
+- Full EN/NL parity across remaining pages unconfirmed; contact form, banner, program page, news, partners intro, home CTA, home hero highlight, partner CTA buttons, agenda notices, and footer are done.
 - News articles likely sourced from a data/content structure — exact storage mechanism not yet visible.
 - Merchandise page scope (shop integration vs. display-only) unclear; page contains a hidden SEO description.
 - Photo gallery organization and asset directory conventions need confirmation.
 - The race-impression banner is a placeholder — actual media asset/design still to be provided.
 - Hidden Programma page still describes the race as upcoming; may need "finished" treatment for consistency.
 - Whether the hero-with-background-photo pattern should extend to other pages (news, biography) is not yet requested.
+- How the contact form submissions are delivered (email service, backend) is not yet visible.
