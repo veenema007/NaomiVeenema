@@ -281,7 +281,7 @@ export const raceCalendar = [
     date: '2026-12-13',
     endDate: null,
     flag: '🇳🇱',
-    status: 'scheduled',
+    status: 'finished',
     time: '10:30 - 18:45',
   },
 ];

@@ -177,9 +177,12 @@ function Countdown() {
           <div className="absolute -right-10 -top-10 h-28 w-28 rounded-full border border-gold-500/20" />
           <div className="absolute -right-4 -top-4 h-16 w-16 rounded-full border border-gold-500/20" />
           <div className="relative z-10">
-            <div className="mb-4 flex items-center gap-2 text-gold-400">
-              <Calendar size={18} />
-              <span className="font-display text-xs font-bold uppercase tracking-[0.24em]">{t.home.countdownEyebrow}</span>
+            <div className="mb-4 flex items-center justify-between gap-2">
+              <div className="flex items-center gap-2 text-gold-400">
+                <Calendar size={18} />
+                <span className="font-display text-xs font-bold uppercase tracking-[0.24em]">{t.home.countdownEyebrow}</span>
+              </div>
+              <span className="px-3 py-1 bg-white/10 text-white/60 text-xs font-display uppercase tracking-wider rounded">{t.home.raceBannerFinished}</span>
             </div>
             <p className="font-display text-sm font-bold uppercase tracking-wider text-white/70">{t.home.raceBannerDate}</p>
             <h2 className="mt-1 font-display text-2xl font-bold uppercase leading-tight text-white">Into the dark</h2>
@@ -225,6 +228,13 @@ function Countdown() {
               {soundOn ? <Volume2 size={20} /> : <VolumeX size={20} />}
             </button>
           </div>
+        </div>
+      </div>
+
+      <div className="container-max relative z-10 mt-8">
+        <div className="flex items-center justify-center gap-3 rounded-lg border border-gold-500/30 bg-racing-black/80 px-6 py-4 text-center">
+          <Clock size={18} className="flex-shrink-0 text-gold-500" />
+          <p className="text-sm md:text-base text-white/80">{t.home.impressieBanner}</p>
         </div>
       </div>
     </section>

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Calendar, MapPin } from 'lucide-react';
+import { Calendar, MapPin, Megaphone } from 'lucide-react';
 import PageHeader from '@/components/PageHeader';
 import { useLang } from '@/i18n/LanguageContext';
 import { raceCalendar, naomiImages } from '@/data/content';
@@ -84,6 +84,12 @@ export default function Agenda() {
                 {f.label}
               </button>
             ))}
+          </div>
+
+          {/* Notice */}
+          <div className="mt-10 flex items-center justify-center gap-3 rounded-lg border border-gold-500/30 bg-racing-dark px-6 py-4 text-center">
+            <Megaphone size={18} className="flex-shrink-0 text-gold-500" />
+            <p className="text-sm md:text-base text-white/80">{t.agenda.notice2027}</p>
           </div>
 
           {/* Race list */}
