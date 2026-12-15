@@ -11,7 +11,7 @@ export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' });
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
 
@@ -159,15 +159,18 @@ export default function Contact() {
                   <label className="block text-white/60 text-xs font-display uppercase tracking-wider mb-2">
                     {t.contact.subject} *
                   </label>
-                  <input
-                    type="text"
+                  <select
                     name="subject"
                     required
                     value={form.subject}
                     onChange={handleChange}
-                    placeholder={t.contact.subjectPlaceholder}
-                    className="w-full bg-racing-black border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-white/30 focus:border-gold-500/50 focus:outline-none transition-colors"
-                  />
+                    className="w-full bg-racing-black border border-white/10 rounded-lg px-4 py-3 text-white focus:border-gold-500/50 focus:outline-none transition-colors"
+                  >
+                    <option value="" disabled>{t.contact.subjectPlaceholder}</option>
+                    <option value={t.contact.subjectSponsorship}>{t.contact.subjectSponsorship}</option>
+                    <option value={t.contact.subjectPress}>{t.contact.subjectPress}</option>
+                    <option value={t.contact.subjectGeneral}>{t.contact.subjectGeneral}</option>
+                  </select>
                 </div>
                 <div className="mb-6">
                   <label className="block text-white/60 text-xs font-display uppercase tracking-wider mb-2">
