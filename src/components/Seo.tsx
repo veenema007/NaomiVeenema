@@ -9,7 +9,7 @@ type SeoProps = {
 };
 
 const BASE_URL = 'https://naomiveenema.nl';
-const DEFAULT_IMAGE = '/images/logo/ndv-logo-header.png';
+const DEFAULT_IMAGE = '/images/logo/ndv-logo-header.webp';
 
 export default function Seo({ title, description, path = '', image, full }: SeoProps) {
   const url = `${BASE_URL}${path}`;

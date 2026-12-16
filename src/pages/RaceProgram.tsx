@@ -19,7 +19,7 @@ export default function RaceProgram() {
       <section className="relative min-h-screen flex items-center overflow-hidden bg-racing-black">
         <div className="absolute inset-0">
           <img
-            src="/images/news/DSC_2239.jpg"
+            src="/images/news/DSC_2239.webp"
             alt=""
             className="w-full h-full object-cover object-center opacity-25"
             fetchPriority="high"

@@ -24,7 +24,7 @@ export default function Footer() {
             <Link to="/" className="flex items-center gap-3 mb-4 group">
               <span className="flex h-16 w-16 items-center justify-center rounded-full border-2 border-[#D3AE36] bg-black p-2 shadow-lg transition-transform duration-300 group-hover:scale-105">
                 <img
-                  src="/images/logo/ndv-logo.png"
+                  src="/images/logo/ndv-logo.webp"
                   alt="NDV Racing"
                   className="h-full w-full scale-110 object-contain"
                 />

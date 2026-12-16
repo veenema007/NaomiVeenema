@@ -75,7 +75,7 @@ export default function Partners() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="/images/news/Sponsorevent_Sponsoren_01.jpeg"
+            src="/images/news/Sponsorevent_Sponsoren_01.webp"
             alt=""
             className="w-full h-full object-cover object-center"
             loading="lazy"

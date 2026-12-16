@@ -49,7 +49,7 @@ export default function Navbar() {
             <Link to="/" className="flex items-center gap-3 group">
               <span className="flex h-40 w-40 translate-y-2 items-center justify-center rounded-full border-[3px] border-[#D3AE36] bg-black p-5 shadow-lg transition-transform duration-300 group-hover:scale-105">
                 <img
-                  src="/images/logo/ndv-logo.png"
+                  src="/images/logo/ndv-logo.webp"
                   alt="NDV Racing"
                   className="h-full w-full scale-[1.2] object-contain"
                 />
