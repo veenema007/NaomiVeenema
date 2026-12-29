@@ -229,7 +229,7 @@ function Countdown() {
           >
             <div className="absolute -right-10 -top-10 h-28 w-28 rounded-full border border-gold-500/20" />
             <div className="absolute -right-4 -top-4 h-16 w-16 rounded-full border border-gold-500/20" />
-            <div className="relative z-10">
+            <div className="relative z-10 flex h-full flex-col">
               <div className="mb-4 flex items-center gap-2 text-gold-400">
                 <Calendar size={18} />
                 <span className="font-display text-xs font-bold uppercase tracking-[0.24em]">{eyebrow}</span>
@@ -237,7 +237,7 @@ function Countdown() {
               <p className="font-display text-sm font-bold uppercase tracking-wider text-white/70">{formatDate(race.date)}</p>
               <h2 className="mt-1 font-display text-xl sm:text-2xl font-bold uppercase leading-tight text-white">{race.name}</h2>
               <p className="mt-2 text-sm text-white/70">{race.circuit}, {lang === 'nl' ? race.country : race.countryEn} {race.flag}</p>
-              <div className="mt-5 border-t border-white/10 pt-5">
+              <div className="mt-auto border-t border-white/10 pt-5">
                 <CountdownClock target={new Date(`${race.date}T10:00:00`)} />
               </div>
             </div>
