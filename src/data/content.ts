@@ -365,7 +365,7 @@ export const raceCalendar = [
   {
     id: 13,
     round: null,
-    name: 'Kart T4 Tillotson',
+    name: 'Nederlands Kampioenschap 4-takt, kart Tillotson T4',
     circuit: 'Karting Genk',
     country: 'België',
     countryEn: 'Belgium',
@@ -378,7 +378,7 @@ export const raceCalendar = [
   {
     id: 14,
     round: null,
-    name: 'Kart T4 Tillotson',
+    name: 'Nederlands Kampioenschap 4-takt, kart Tillotson T4',
     circuit: 'Karting Emmen',
     country: 'Nederland',
     countryEn: 'Netherlands',
@@ -391,7 +391,7 @@ export const raceCalendar = [
   {
     id: 15,
     round: null,
-    name: 'Kart T4 Tillotson',
+    name: 'Nederlands Kampioenschap 4-takt, kart Tillotson T4',
     circuit: 'Karting des Fagnes, Mariembourg',
     country: 'België',
     countryEn: 'Belgium',
@@ -404,7 +404,7 @@ export const raceCalendar = [
   {
     id: 16,
     round: null,
-    name: 'Kart T4 Tillotson',
+    name: 'Nederlands Kampioenschap 4-takt, kart Tillotson T4',
     circuit: 'Circuit De Landsard, Eindhoven',
     country: 'Nederland',
     countryEn: 'Netherlands',
@@ -417,7 +417,7 @@ export const raceCalendar = [
   {
     id: 17,
     round: null,
-    name: 'Kart T4 Tillotson',
+    name: 'Nederlands Kampioenschap 4-takt, kart Tillotson T4',
     circuit: 'Erftlandring, Kerpen',
     country: 'Duitsland',
     countryEn: 'Germany',
@@ -430,7 +430,7 @@ export const raceCalendar = [
   {
     id: 18,
     round: null,
-    name: 'Kart T4 Tillotson',
+    name: 'Nederlands Kampioenschap 4-takt, kart Tillotson T4',
     circuit: 'Kartbaan Strijen',
     country: 'Nederland',
     countryEn: 'Netherlands',
@@ -443,7 +443,7 @@ export const raceCalendar = [
   {
     id: 19,
     round: null,
-    name: 'T4 Nations Cup, Kart T4 Tillotson',
+    name: 'T4 Nations Cup, kart Tillotson T4',
     circuit: 'South Garda Karting, Lonato',
     country: 'Italië',
     countryEn: 'Italy',
@@ -456,7 +456,7 @@ export const raceCalendar = [
   {
     id: 20,
     round: null,
-    name: 'Kart T4 Tillotson',
+    name: 'Nederlands Kampioenschap 4-takt, kart Tillotson T4',
     circuit: 'RACB Karting Spa-Francorchamps',
     country: 'België',
     countryEn: 'Belgium',
@@ -469,7 +469,7 @@ export const raceCalendar = [
   {
     id: 21,
     round: null,
-    name: 'Kart T4 Tillotson',
+    name: 'Nederlands Kampioenschap 4-takt, kart Tillotson T4',
     circuit: 'Circuit Park Berghem',
     country: 'Nederland',
     countryEn: 'Netherlands',
