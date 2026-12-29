@@ -6,7 +6,7 @@ import { galleryImages, naomiImages, newsArticles } from '@/data/content';
 import Seo from '@/components/Seo';
 
 type GalleryImage = {
-  id: string;
+  id: string | number;
   category: string;
   url: string;
   alt: string;

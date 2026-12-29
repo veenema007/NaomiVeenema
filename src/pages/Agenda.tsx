@@ -87,6 +87,20 @@ export default function Agenda() {
             ))}
           </div>
 
+          <div className="mb-10 overflow-hidden rounded-2xl border border-gold-500/25 bg-racing-dark shadow-xl shadow-black/20">
+            <img
+              src="/images/news/racekalender_2027.webp"
+              alt={lang === 'nl' ? 'Racekalender 2027 van Naomi Veenema' : 'Naomi Veenema 2027 race calendar'}
+              className="w-full object-cover"
+              loading="lazy"
+            />
+            <div className="border-t border-white/10 px-5 py-4 text-center">
+              <p className="font-display text-sm font-bold uppercase tracking-wider text-gold-400">
+                {lang === 'nl' ? 'Racekalender 2027' : '2027 race calendar'}
+              </p>
+            </div>
+          </div>
+
           {/* Race list */}
           {filteredRaces.length === 0 ? (
             <p className="text-white/50 text-center py-20">{t.agenda.noRaces}</p>
