@@ -13,10 +13,8 @@ type CountdownValues = {
   total: number;
 };
 
-const targetDate = new Date('2026-12-13T12:45:00');
-
-function getCountdownValues(): CountdownValues {
-  const total = Math.max(0, targetDate.getTime() - Date.now());
+function getCountdownValues(target: Date): CountdownValues {
+  const total = Math.max(0, target.getTime() - Date.now());
   const totalSeconds = Math.floor(total / 1000);
 
   return {
@@ -127,19 +125,19 @@ function playTick(audioContext: AudioContext): void {
   delayFilter.connect(masterGain);
 }
 
-function Countdown() {
-  const { lang, t } = useLang();
-  const [countdown, setCountdown] = useState<CountdownValues>(getCountdownValues);
+function CountdownClock({ target }: { target: Date }) {
+  const { t } = useLang();
+  const [countdown, setCountdown] = useState<CountdownValues>(() => getCountdownValues(target));
   const [soundOn, setSoundOn] = useState(false);
   const audioContextRef = useRef<AudioContext | null>(null);
 
   useEffect(() => {
     const interval = window.setInterval(() => {
-      setCountdown(getCountdownValues());
+      setCountdown(getCountdownValues(target));
     }, 1000);
 
     return () => window.clearInterval(interval);
-  }, []);
+  }, [target]);
 
   useEffect(() => {
     if (!soundOn || countdown.total <= 0) return;
@@ -170,71 +168,94 @@ function Countdown() {
   ];
 
   return (
+    <>
+      <div className="grid grid-cols-4 gap-2 sm:gap-3">
+        {units.map((unit) => (
+          <div key={unit.label} className="text-center">
+            <div className="rounded-lg border border-white/10 bg-racing-black/80 py-2 sm:py-3 shadow-lg shadow-black/20">
+              <span className="block font-display font-bold text-2xl sm:text-3xl text-white tabular-nums">{String(unit.value).padStart(2, '0')}</span>
+            </div>
+            <span className="mt-1.5 block font-display text-[10px] sm:text-xs uppercase tracking-widest text-white/50">{unit.label}</span>
+          </div>
+        ))}
+      </div>
+      <div className="mt-3 flex justify-center">
+        <button
+          type="button"
+          onClick={toggleSound}
+          aria-pressed={soundOn}
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-gold-500/50 text-gold-400 transition-colors hover:bg-gold-500/10"
+          aria-label={soundOn ? t.home.countdownSoundOff : t.home.countdownSoundOn}
+          title={soundOn ? t.home.countdownSoundOff : t.home.countdownSoundOn}
+        >
+          {soundOn ? <Volume2 size={18} /> : <VolumeX size={18} />}
+        </button>
+      </div>
+    </>
+  );
+}
+
+function Countdown() {
+  const { lang, t } = useLang();
+
+  const scheduledRaces = raceCalendar
+    .filter((r) => r.status === 'scheduled')
+    .sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime());
+  const nextKart = scheduledRaces.find((r) => r.name.includes('Tillotson'));
+  const nextBmw = scheduledRaces.find((r) => r.name.includes('BMW'));
+
+  const formatDate = (dateStr: string) => {
+    const date = new Date(dateStr);
+    return date.toLocaleDateString(lang === 'nl' ? 'nl-NL' : 'en-GB', {
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+    });
+  };
+
+  const blocks = [
+    { race: nextKart, eyebrow: t.home.nextKartRace },
+    { race: nextBmw, eyebrow: t.home.nextBmwRace },
+  ].filter((b): b is { race: (typeof raceCalendar)[number]; eyebrow: string } => b.race != null);
+
+  return (
     <section className="relative overflow-hidden bg-carbon border-y border-gold-500/20 section-pad">
       <div className="absolute inset-0 bg-gradient-to-r from-burgundy-900/40 via-transparent to-burgundy-900/40" />
-      <div className="container-max relative z-10 grid items-center gap-8 lg:grid-cols-[minmax(280px,0.85fr)_minmax(0,1.6fr)]">
-        <div className="relative overflow-hidden rounded-2xl border border-gold-500/40 bg-gradient-to-br from-burgundy-950 via-burgundy-900/80 to-racing-black p-5 shadow-xl shadow-black/30 sm:p-6">
-          <div className="absolute -right-10 -top-10 h-28 w-28 rounded-full border border-gold-500/20" />
-          <div className="absolute -right-4 -top-4 h-16 w-16 rounded-full border border-gold-500/20" />
-          <div className="relative z-10">
-            <div className="mb-4 flex items-center justify-between gap-2">
-              <div className="flex items-center gap-2 text-gold-400">
+      <div className="container-max relative z-10 grid gap-6 lg:grid-cols-2 lg:gap-8">
+        {blocks.map(({ race, eyebrow }) => (
+          <div
+            key={race.id}
+            className="relative overflow-hidden rounded-2xl border border-gold-500/40 bg-gradient-to-br from-burgundy-950 via-burgundy-900/80 to-racing-black p-5 shadow-xl shadow-black/30 sm:p-6"
+          >
+            <div className="absolute -right-10 -top-10 h-28 w-28 rounded-full border border-gold-500/20" />
+            <div className="absolute -right-4 -top-4 h-16 w-16 rounded-full border border-gold-500/20" />
+            <div className="relative z-10">
+              <div className="mb-4 flex items-center gap-2 text-gold-400">
                 <Calendar size={18} />
-                <span className="font-display text-xs font-bold uppercase tracking-[0.24em]">{t.home.countdownEyebrow}</span>
+                <span className="font-display text-xs font-bold uppercase tracking-[0.24em]">{eyebrow}</span>
               </div>
-              <span className="px-3 py-1 bg-white/10 text-white/60 text-xs font-display uppercase tracking-wider rounded">{t.home.raceBannerFinished}</span>
-            </div>
-            <p className="font-display text-sm font-bold uppercase tracking-wider text-white/70">{t.home.raceBannerDate}</p>
-            <h2 className="mt-1 font-display text-2xl font-bold uppercase leading-tight text-white">Into the dark</h2>
-            <p className="mt-2 text-sm leading-relaxed text-white/70">{t.home.raceBannerSubtitle}</p>
-            <div className="mt-5 grid grid-cols-2 gap-3 border-t border-white/10 pt-4">
-              <div>
-                <span className="block text-[10px] font-bold uppercase tracking-wider text-gold-400">{t.home.raceBannerQual}</span>
-                <span className="mt-1 block font-display text-sm font-bold text-white">{lang === 'nl' ? '10.30–11.30 uur' : '10:30–11:30 AM'}</span>
-              </div>
-              <div>
-                <span className="block text-[10px] font-bold uppercase tracking-wider text-gold-400">{t.home.raceBannerStart}</span>
-                <span className="mt-1 block font-display text-sm font-bold text-white">{lang === 'nl' ? '12.45 uur' : '12:45 PM'}</span>
+              <p className="font-display text-sm font-bold uppercase tracking-wider text-white/70">{formatDate(race.date)}</p>
+              <h2 className="mt-1 font-display text-xl sm:text-2xl font-bold uppercase leading-tight text-white">{race.name}</h2>
+              <p className="mt-2 text-sm text-white/70">{race.circuit}, {lang === 'nl' ? race.country : race.countryEn} {race.flag}</p>
+              <div className="mt-5 border-t border-white/10 pt-5">
+                <CountdownClock target={new Date(`${race.date}T10:00:00`)} />
               </div>
             </div>
-            <Link
-              to="/programma"
-              className="btn-gold group mt-5 inline-flex w-full items-center justify-center gap-2"
-            >
-              {t.home.programButton}
-              <ChevronRight size={18} className="group-hover:translate-x-1 transition-transform" />
-            </Link>
           </div>
-        </div>
-
-        <div className="flex items-center justify-center">
-          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5">
-            {units.map((unit) => (
-              <div key={unit.label} className="min-w-[68px] sm:min-w-[88px] text-center">
-                <div className="rounded-lg border border-white/10 bg-racing-black/80 px-2 py-3 sm:px-4 sm:py-4 shadow-lg shadow-black/20">
-                  <span className="block font-display font-bold text-3xl sm:text-5xl text-white tabular-nums">{String(unit.value).padStart(2, '0')}</span>
-                </div>
-                <span className="mt-2 block font-display text-xs uppercase tracking-widest text-white/50">{unit.label}</span>
-              </div>
-            ))}
-            <button
-              type="button"
-              onClick={toggleSound}
-              aria-pressed={soundOn}
-              className="ml-1 inline-flex h-12 w-12 items-center justify-center rounded-full border border-gold-500/50 text-gold-400 transition-colors hover:bg-gold-500/10"
-              aria-label={soundOn ? t.home.countdownSoundOff : t.home.countdownSoundOn}
-              title={soundOn ? t.home.countdownSoundOff : t.home.countdownSoundOn}
-            >
-              {soundOn ? <Volume2 size={20} /> : <VolumeX size={20} />}
-            </button>
-          </div>
-        </div>
+        ))}
       </div>
 
       <div className="container-max relative z-10 mt-8">
-        <div className="flex items-center justify-center gap-3 rounded-lg border border-gold-500/30 bg-racing-black/80 px-6 py-4 text-center">
+        <div className="flex flex-wrap items-center justify-center gap-3 rounded-lg border border-gold-500/30 bg-racing-black/80 px-6 py-4 text-center">
           <Clock size={18} className="flex-shrink-0 text-gold-500" />
           <p className="text-sm md:text-base text-white/80">{t.home.impressieBanner}</p>
+          <Link
+            to="/programma"
+            className="inline-flex items-center gap-1 font-display text-sm md:text-base font-bold uppercase tracking-wider text-gold-400 transition-colors hover:text-gold-300"
+          >
+            {t.home.programButton}
+            <ChevronRight size={16} />
+          </Link>
         </div>
       </div>
     </section>
