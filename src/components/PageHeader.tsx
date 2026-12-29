@@ -2,14 +2,20 @@ interface PageHeaderProps {
   title: string;
   subtitle?: string;
   bgImage?: string;
+  bgImageClassName?: string;
 }
 
-export default function PageHeader({ title, subtitle, bgImage }: PageHeaderProps) {
+export default function PageHeader({ title, subtitle, bgImage, bgImageClassName }: PageHeaderProps) {
   return (
     <section className="relative pt-32 pb-16 md:pt-40 md:pb-20 overflow-hidden">
       {bgImage && (
         <div className="absolute inset-0">
-          <img src={bgImage} alt="" className="w-full h-full object-cover opacity-25" loading="lazy" />
+          <img
+            src={bgImage}
+            alt=""
+            className={`w-full h-full object-cover opacity-25 ${bgImageClassName ?? ''}`}
+            loading="lazy"
+          />
           <div className="absolute inset-0 bg-gradient-to-b from-racing-black/80 via-racing-black/70 to-racing-black" />
         </div>
       )}
