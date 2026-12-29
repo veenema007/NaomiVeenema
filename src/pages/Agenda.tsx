@@ -66,7 +66,8 @@ export default function Agenda() {
         title={t.seo.agendaH1}
         subtitle={t.agenda.subtitle}
         bgImage="/images/news/racekalender_2027.webp"
-        bgImageClassName="object-[center_48%] blur-sm scale-105"
+        bgImageClassName="object-[center_48%] blur-[2px] scale-105"
+        bgImageOpacity={0.4}
       />
 
       <section className="section-pad">
