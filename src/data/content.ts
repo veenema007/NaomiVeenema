@@ -485,6 +485,26 @@ export const careerHistory = [
 
 export const newsArticles = [
   {
+    id: 17,
+    category: 'race',
+    date: '2026-12-13',
+    image: '/images/news/NDV_BB_Assen.webp',
+    imagePosition: 'center 50%',
+    images: [
+      '/images/news/NDV_BB_Assen.webp',
+      '/images/news/BMW_120i_speed.webp',
+      '/images/news/BMW_120i_rain.webp',
+      '/images/news/BMW_120i_team.webp',
+      '/images/news/BMW_120i_dark.webp',
+    ],
+    titleNl: 'Mijn eerste 6-uurs endurance race: Into the dark op TT Circuit Assen',
+    titleEn: 'My first 6-hour endurance race: Into the dark at TT Circuit Assen',
+    excerptNl: 'Op 13 december reed ik mijn eerste race in de autosport: de 6-uurs endurance race Into the dark op TT Circuit Assen.',
+    excerptEn: 'On 13 December, I raced my first event in car racing: the 6-hour endurance race Into the dark at TT Circuit Assen.',
+    bodyNl: 'Op zondag 13 december reed ik mijn eerste race in de autosport: Into the dark, een 6-uurs endurance race op TT Circuit Assen. Na mijn jaren in de karting was dit een bijzonder moment. Voor het eerst stond ik met een raceauto aan de start van een officiële endurance race.\n\nDe racedag begon met de tijdtraining van 10.30 tot 11.30 uur. Daarna maakten we ons klaar voor de start. Om 12.45 uur ging de race van start en reden we door tot 18.45 uur, toen het steeds donkerder werd op het circuit. Zes uur lang draaide alles om focus, ritme en samenwerken.\n\nIk ben ontzettend blij dat ik deze eerste stap in de autosport heb mogen zetten. Into the dark was een intensieve en bijzondere ervaring, met veel nieuwe indrukken en lessen die ik meeneem naar mijn debuutseizoen in de FinaLeaseCup in 2027.',
+    bodyEn: 'On Sunday 13 December, I raced my first event in car racing: Into the dark, a 6-hour endurance race at TT Circuit Assen. After my years in karting, this was a very special moment. For the first time, I lined up in a race car for an official endurance race.\n\nThe race day started with qualifying from 10:30 to 11:30 AM. Afterwards, we prepared for the start. The race began at 12:45 PM and continued until 6:45 PM, as darkness gradually settled over the circuit. For six hours, everything was about focus, rhythm and teamwork.\n\nI am incredibly happy to have taken this first step into car racing. Into the dark was an intense and special experience, full of new impressions and lessons that I will take with me into my FinaLeaseCup debut season in 2027.'
+  },
+  {
     id: 16,
     category: 'race',
     date: '2026-12-08',
